@@ -14,6 +14,8 @@ zero core loss, original fully backed up and recoverable.
 - `skills/01-memory-audit/SKILL.md` — trigger conditions, 7-step audit flow,
   guardrails, report template, wrong-vs-right example.
   触发条件、七步审计流程、护栏、报告模板、错误/正确对照例。
+- `notify/` — unified notifications for multi-account agents (see below).
+  多账号 Agent 统一通知免费件（见下）。
 
 ## The method in 30 seconds / 方法摘要
 1. Back up the original with a timestamp — recoverable before deletable.
@@ -29,9 +31,21 @@ Copy `skills/01-memory-audit/` into your custom skills directory, or merge
 SKILL.md into your rules file. Then say "整理记忆" / "audit my memory".
 Works with any agent that supports SKILL.md or rule files. Pure Markdown.
 
+## New: Unified notifications for multi-account agents / 统一通知
+Running several AI accounts but only logged into one? Tasks finish and
+approvals stall in the account you're not watching. `notify/` gives every
+agent one shared channel to your phone — trigger rules (approvals push first,
+quiet hours, no spam), signed titles so you know which account to switch to,
+and channel picks by region (WxPusher / ntfy / Bark / Pushover).
+Free lite: rule template + multi-channel script, placeholders only.
+
+多个 AI 账号、同一时间只能登一个？任务在 A 账号跑完、审批卡在 B 账号，
+消息就沉了。`notify/` 给所有 Agent 一条共同的叫人通道：一条 HTTP 请求推到
+手机，署名标清哪个账号。规则模板+多通道脚本免费，密钥自己填占位符。
+
 ## Full pack / 完整版
 The full system adds task routing, vet-before-install tool discipline,
-grill-first requirement checks, weekly self-evolution research and candidate
-management — the other five modules that keep an agent sane long-term.
-In preparation; this free module is the quality sample. Feedback welcome
-via Issues — especially where the method broke for you.
+grill-first requirement checks, weekly self-evolution research, candidate
+management and unified notifications — the modules that keep an agent sane
+long-term. In preparation; these free modules are the quality sample.
+Feedback welcome via Issues — especially where the method broke for you.
