@@ -1,6 +1,6 @@
 ---
 name: memory-audit
-description: 长期记忆防臃肿审计。当常驻记忆文件超过阈值、助手开始忘事/重复犯错/答非所问，或用户说"整理记忆/审计记忆/你变笨了"时使用。
+description: Audit and slim a bloated always-loaded agent memory file (MEMORY.md / AGENTS.md). Use when the agent starts forgetting, repeating mistakes, or ignoring rules, when memory exceeds ~20KB, or when the user says "audit my memory" / "整理记忆" / "你变笨了". Field-tested 25.1KB -> 8.0KB with full backup and zero core loss.
 ---
 
 # 记忆审计精简
