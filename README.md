@@ -49,3 +49,11 @@ grill-first requirement checks, weekly self-evolution research, candidate
 management and unified notifications — the modules that keep an agent sane
 long-term. In preparation; these free modules are the quality sample.
 Feedback welcome via Issues — especially where the method broke for you.
+
+## China digital services / 中国本地数字服务
+China-based. I help overseas folks with China-related digital tasks:
+Chinese research, platform info checks (1688/Taobao supplier shortlisting),
+translation & localization, and messaging suppliers in Chinese to confirm
+pricing/specs before you commit. Digital only — no physical QC, freight,
+or payments. Details: https://dev.to/buzhonger/need-something-checked-in-china-i-do-the-digital-part-9ik
+Reach me via GitHub Issues or X @ChinaDeskAI.
