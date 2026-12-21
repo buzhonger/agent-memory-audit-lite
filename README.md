@@ -27,7 +27,13 @@ zero core loss, original fully backed up and recoverable.
 6. Never silently delete memory. Report the diff.
 
 ## Install / 安装
-Copy `skills/01-memory-audit/` into your custom skills directory, or merge
+Install with the skills CLI:
+
+```bash
+npx skills add buzhonger/agent-memory-audit-lite
+```
+
+Or copy `skills/01-memory-audit/` into your custom skills directory, or merge
 SKILL.md into your rules file. Then say "整理记忆" / "audit my memory".
 Works with any agent that supports SKILL.md or rule files. Pure Markdown.
 
