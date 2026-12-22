@@ -1,14 +1,30 @@
-# Agent Memory Audit (Free Lite) — 记忆审计精简 · 免费版
+# Your agent isn't getting dumber. Its memory file is rotting.
 
-Your AI assistant gets dumber the more you use it? It's probably not the model.
-It's your always-loaded memory file: duplicates, expired commitments and
-contradictory rules diluting every rule that matters.
+This is **not** another memory layer. No vector store, no embeddings,
+no recall engine, nothing to install into your stack.
 
-Field-tested result: one audit took a real memory file from **25.1KB → 8.0KB**,
-zero core loss, original fully backed up and recoverable.
+It's governance for the memory file you already load every turn —
+the MEMORY.md / rules file that only ever grows. Duplicates, expired
+commitments and contradictory rules pile up until the rules that matter
+get diluted, and your assistant starts forgetting, repeating mistakes,
+and ignoring instructions you know you wrote down.
 
-你的 AI 助手越用越笨、忘事、重复犯错？多半不是模型的问题，是常驻记忆臃肿了。
-实测：一次审计把常驻记忆从 25.1KB 精简到 8.0KB，核心零丢失，原文完整备份。
+Field-tested: one audit took a real always-loaded memory file from
+**25.1KB → 8.0KB**, zero core loss, original fully backed up and
+recoverable. The free lite below is the exact 7-step audit used,
+as a pure-Markdown SKILL.md — copy it in, say "audit my memory",
+review the diff. Nothing is ever silently deleted.
+
+你的 AI 助手越用越笨、忘事、重复犯错？多半不是模型的问题，
+是常驻记忆文件烂了。这不是又一个记忆层（不存储、不检索、不加系统），
+是治理你已经在用的那份每轮都加载的记忆：一次审计 25.1KB → 8.0KB，
+核心零丢失，原文完整备份，纯 Markdown 零依赖。
+
+**Who this is for:** anyone whose agent has a long-lived memory/rules
+file that has grown for weeks. **Who it's not for:** if you want your
+agent to store and recall conversations, you want a memory layer
+(mem0, claude-mem) — different problem, different tool. This repo
+keeps the file you already trust from rotting.
 
 ## What's inside / 包含
 - `skills/01-memory-audit/SKILL.md` — trigger conditions, 7-step audit flow,
